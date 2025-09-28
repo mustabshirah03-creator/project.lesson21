@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Methods and Loops Project</title>
+</head>
+<body>
+
+<script>
+document.write("<h3>Random Numbers:</h3>");
+for (i = 0; i < 5; i++) 
+{
+    var randomNum = Math.floor(Math.random() * 50);
+    document.write(randomNum + "<br>");
+}
+
+//Current Date
+var today = new Date();
+document.write("<h3>Today's Date:</h3>");
+document.write(today.toDateString() + "<br>");
+
+//Rounded random number
+var randomValue = Math.random() * 50;
+var roundedValue = Math.round(randomValue);
+document.write("<h3>Rounded Random Number:</h3>");
+document.write(roundedValue + "<br>");
+
+//Switch Example (Optional)
+var day = today.getDay();  
+document.write("<h3>Day of the Week:</h3>");
+switch(day) {
+    case 0: document.write("Sunday"); break;
+    case 1: document.write("Monday"); break;
+    case 2: document.write("Tuesday"); break;
+    case 3: document.write("Wednesday"); break;
+    case 4: document.write("Thursday"); break;
+    case 5: document.write("Friday"); break;
+    case 6: document.write("Saturday"); break;
+}
+</script>
+
+</body>
+</html>
